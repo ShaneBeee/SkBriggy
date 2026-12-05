@@ -12,7 +12,7 @@ configurations.matching { it.isCanBeResolved }.configureEach {
 // Version of SkBriggy
 val projectVersion = "1.8.0"
 // Where this builds on the server
-val serverLocation = "Skript/26-1"
+val serverLocation = "Skript/26-3"
 // Minecraft version to build against
 val minecraftVersion = "26.1.2"
 
@@ -29,7 +29,7 @@ repositories {
     maven("https://repo.skriptlang.org/releases")
 
     // Command Api Snapshots
-    maven("https://s01.oss.sonatype.org/content/repositories")
+    maven("https://repo.codemc.org/repository/maven-public/")
 
     // JitPack repo
     maven("https://jitpack.io")
@@ -49,7 +49,7 @@ dependencies {
     compileOnly("com.github.ShaneBeee:SkBee:3.23.0@jar")
 
     // Command Api
-    implementation("dev.jorel:commandapi-paper-shade:11.2.0")
+    implementation("dev.jorel:commandapi-paper-shade:12.2.0-SNAPSHOT")
 
     // bStats
     implementation("org.bstats:bstats-bukkit:3.1.0")
