@@ -10,7 +10,7 @@ configurations.matching { it.isCanBeResolved }.configureEach {
 }
 
 // Version of SkBriggy
-val projectVersion = "1.8.0"
+val projectVersion = "1.8.1"
 // Where this builds on the server
 val serverLocation = "Skript/26-3"
 // Minecraft version to build against
